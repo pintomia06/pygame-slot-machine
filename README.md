@@ -4,7 +4,7 @@ A graphical slot machine game built with Python and Pygame, featuring custom sym
 
 ## Preview
 
-![Slot Machine](images/slot_machine.png)
+![Slot Machine](slot_machine.png)
 
 ## Features
 
